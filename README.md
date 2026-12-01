@@ -1,2 +1,2 @@
-# PSCP_Lab_Experiment
+# PSCP_Lab_Experiments
 10 PSCP C Programming Lab Experiments
